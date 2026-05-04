@@ -1,6 +1,6 @@
 ---
 title: Monday Mornings
-main_image: images/ben-gravey.png
+main_image: /images/ben-gravey.png
 header: Monday Mornings
 hook: "A cinematographer's call to honor your interests."
 date: 2026-05-01
